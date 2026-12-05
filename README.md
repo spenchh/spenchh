@@ -40,10 +40,6 @@ Digital design at NASA, NU Silicon Initiative, and Northwestern Solar Car.
 
 VHDL, Tcl, Bash, Xcelium, Genus, Innovus, cocotb, Verilator, Icarus Verilog, Xpedition, Altium Designer, Linux, Git
 
-## Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Spencer%20Kogoma-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/spencerkogoma)
-
 ## GitHub Activity
 
 ![GitHub Stats](https://github-readme-stats.shion.dev/api?username=spenchh&theme=gotham&hide_border=true&include_all_commits=true&count_private=true)
