@@ -8,9 +8,9 @@ FPGA/ASIC Design & Low-latency enthusianst
 
 ## Repos
 
-- [10GbE market-data datapath](https://github.com/spenchh/10GbE-FPGA-Datapath) — VCU118 Ethernet receive logic and a cocotb-tested quote decoder.
-- [FPGA motor control](https://github.com/spenchh/FPGA-foc-motor-control) — Fixed-point control RTL that met 100 MHz post-route.
-- [3×3 systolic MAC array](https://portfolio-beta-ebon-62.vercel.app/projects/systolic-mac-array.html) — Signed 8-bit MAC array that met a 500 MHz constraint in Nangate 45 nm.
+- [10GbE market-data datapath](https://github.com/spenchh/10GbE-FPGA-Datapath) — VCU118 Ethernet receive logic and a cocotb-tested quote decoder
+- [FPGA motor control](https://github.com/spenchh/FPGA-foc-motor-control) — Fixed-point control RTL that met 100 MHz post-route
+- [Mixed Signal Telemetry Transients](https://github.com/spenchh/Server-Telemetry-Monitor-FPGA-PCB) — Captures millisecond transients from a custom PCB board
 
 ## Technical Stack
 
