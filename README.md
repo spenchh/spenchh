@@ -16,16 +16,16 @@ I build and verify RTL. I study computer engineering and violin performance at N
 
 ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-RTL-2F4F4F?style=flat-square)
 ![Verilog](https://img.shields.io/badge/Verilog-RTL-2F4F4F?style=flat-square)
-![VHDL](https://img.shields.io/badge/FPGA-Digital%20Design-1F6FEB?style=flat-square)
+![VHDL](https://img.shields.io/badge/VHDL-RTL-2F4F4F?style=flat-square)
 ![Vivado](https://img.shields.io/badge/Vivado-FPGA%20Toolchain-FFB000?style=flat-square)
 ![MATLAB](https://img.shields.io/badge/MATLAB-Modeling-0076A8?style=flat-square)
-Tcl
-Xcelium
-Genus
-Innovus
-cocotb
-Verilator
-IVerilog
+![Tcl](https://img.shields.io/badge/Tcl-Scripting-1F6FEB?style=flat-square)
+![Xcelium](https://img.shields.io/badge/Xcelium-Simulation-1F6FEB?style=flat-square)
+![Genus](https://img.shields.io/badge/Genus-Synthesis-1F6FEB?style=flat-square)
+![Innovus](https://img.shields.io/badge/Innovus-Physical%20Design-1F6FEB?style=flat-square)
+![cocotb](https://img.shields.io/badge/cocotb-Verification-1F6FEB?style=flat-square)
+![Verilator](https://img.shields.io/badge/Verilator-Simulation-1F6FEB?style=flat-square)
+![IVerilog](https://img.shields.io/badge/Icarus%20Verilog-Simulation-1F6FEB?style=flat-square)
 
 
 ### Software
@@ -33,15 +33,17 @@ IVerilog
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-Linux
-Git
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ### Hardware
 
-Siemens Xpedition Designer, Altium Designer
+![Siemens Xpedition Designer](https://img.shields.io/badge/Siemens-Xpedition%20Designer-009999?style=flat-square)
+![Altium Designer](https://img.shields.io/badge/Altium-Designer-A5915F?style=flat-square)
 
 ## GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.shion.dev/api?username=spenchh&theme=gotham&hide_border=true&include_all_commits=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=spenchh&theme=gotham&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+<p>
+  <img width="56%" src="https://github-readme-stats.shion.dev/api?username=spenchh&amp;theme=gotham&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true" alt="GitHub Stats" />
+  <img width="40%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=spenchh&amp;theme=gotham&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true&amp;layout=compact" alt="Top Languages" />
+</p>
