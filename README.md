@@ -41,6 +41,5 @@ FPGA/ASIC Design & Low-latency enthusianst
 ## GitHub Activity
 
 <p>
-  <img width="56%" src="https://github-readme-stats.shion.dev/api?username=spenchh&amp;theme=gotham&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true" alt="GitHub Stats" />
   <img width="40%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=spenchh&amp;theme=gotham&amp;hide_border=true&amp;include_all_commits=true&amp;count_private=true&amp;layout=compact" alt="Top Languages" />
 </p>
