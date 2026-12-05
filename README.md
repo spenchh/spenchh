@@ -12,23 +12,33 @@ I build and verify RTL. I study computer engineering and violin performance at N
 
 ## Technical Stack
 
-### Hardware
+### RTL & Verification
 
 ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-RTL-2F4F4F?style=flat-square)
 ![Verilog](https://img.shields.io/badge/Verilog-RTL-2F4F4F?style=flat-square)
 ![VHDL](https://img.shields.io/badge/FPGA-Digital%20Design-1F6FEB?style=flat-square)
 ![Vivado](https://img.shields.io/badge/Vivado-FPGA%20Toolchain-FFB000?style=flat-square)
 ![MATLAB](https://img.shields.io/badge/MATLAB-Modeling-0076A8?style=flat-square)
+Tcl
+Xcelium
+Genus
+Innovus
+cocotb
+Verilator
+IVerilog
+
 
 ### Software
 
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
+Linux
+Git
 
-### Verification
+### Hardware
 
-Tcl, Bash, Xcelium, Genus, Innovus, cocotb, Verilator, Icarus Verilog, Xpedition, Altium Designer, Linux, Git
+Siemens Xpedition Designer, Altium Designer
 
 ## GitHub Activity
 
