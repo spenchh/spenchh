@@ -1,10 +1,10 @@
 # Spencer Kogoma
 
-I build FPGA datapaths and verify RTL. I study computer engineering and violin performance at Northwestern.
+I build and verify RTL. I study computer engineering and violin performance at Northwestern.
 
 [Portfolio](https://portfolio-beta-ebon-62.vercel.app) · [LinkedIn](https://www.linkedin.com/in/spencerkogoma)
 
-## Selected work
+## Repos
 
 - [10GbE market-data datapath](https://github.com/spenchh/10GbE-FPGA-Datapath) — VCU118 Ethernet receive logic and a cocotb-tested quote decoder.
 - [FPGA motor control](https://github.com/spenchh/FPGA-foc-motor-control) — Fixed-point control RTL that met 100 MHz post-route.
