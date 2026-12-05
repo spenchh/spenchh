@@ -16,7 +16,7 @@ I build and verify RTL. I study computer engineering and violin performance at N
 
 ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-RTL-2F4F4F?style=flat-square)
 ![Verilog](https://img.shields.io/badge/Verilog-RTL-2F4F4F?style=flat-square)
-![FPGA](https://img.shields.io/badge/FPGA-Digital%20Design-1F6FEB?style=flat-square)
+![VHDL](https://img.shields.io/badge/FPGA-Digital%20Design-1F6FEB?style=flat-square)
 ![Vivado](https://img.shields.io/badge/Vivado-FPGA%20Toolchain-FFB000?style=flat-square)
 ![MATLAB](https://img.shields.io/badge/MATLAB-Modeling-0076A8?style=flat-square)
 
@@ -36,7 +36,7 @@ I build and verify RTL. I study computer engineering and violin performance at N
 
 ### Design and Verification
 
-VHDL, Tcl, Bash, Xcelium, Genus, Innovus, cocotb, Verilator, Icarus Verilog, Xpedition, Altium Designer, Linux, Git
+Tcl, Bash, Xcelium, Genus, Innovus, cocotb, Verilator, Icarus Verilog, Xpedition, Altium Designer, Linux, Git
 
 ## GitHub Activity
 
