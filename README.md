@@ -14,15 +14,14 @@ Computer Engineering & violin performance @ Northwestern
 
 ### RTL & Verification
 
-![SystemVerilog](https://img.shields.io/badge/SystemVerilog-RTL-2F4F4F?style=flat-square)
-![Verilog](https://img.shields.io/badge/Verilog-RTL-2F4F4F?style=flat-square)
-![VHDL](https://img.shields.io/badge/VHDL-RTL-2F4F4F?style=flat-square)
-![Vivado](https://img.shields.io/badge/Vivado-FPGA%20Toolchain-FFB000?style=flat-square)
-![Tcl](https://img.shields.io/badge/Tcl-Scripting-1F6FEB?style=flat-square)
-![cocotb](https://img.shields.io/badge/cocotb-Verification-1F6FEB?style=flat-square)
-![Verilator](https://img.shields.io/badge/Verilator-Simulation-1F6FEB?style=flat-square)
-![IVerilog](https://img.shields.io/badge/Icarus%20Verilog-Simulation-1F6FEB?style=flat-square)
-
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-30363D?style=flat-square)
+![Verilog](https://img.shields.io/badge/Verilog-30363D?style=flat-square)
+![VHDL](https://img.shields.io/badge/VHDL-30363D?style=flat-square)
+![Vivado](https://img.shields.io/badge/Vivado-30363D?style=flat-square)
+![Tcl](https://img.shields.io/badge/Tcl-30363D?style=flat-square)
+![cocotb](https://img.shields.io/badge/cocotb-30363D?style=flat-square)
+![Verilator](https://img.shields.io/badge/Verilator-30363D?style=flat-square)
+![Icarus Verilog](https://img.shields.io/badge/Icarus%20Verilog-30363D?style=flat-square)
 
 ### Software
 
