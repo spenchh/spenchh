@@ -1,6 +1,6 @@
 # Spencer Kogoma
 
-I build and verify RTL. I study computer engineering and violin performance at Northwestern.
+Computer Engineering & violin performance @ Northwestern
 
 [Portfolio](https://portfolio-beta-ebon-62.vercel.app) · [LinkedIn](https://www.linkedin.com/in/spencerkogoma)
 
