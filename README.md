@@ -10,8 +10,6 @@ I build and verify RTL. I study computer engineering and violin performance at N
 - [FPGA motor control](https://github.com/spenchh/FPGA-foc-motor-control) — Fixed-point control RTL that met 100 MHz post-route.
 - [3×3 systolic MAC array](https://portfolio-beta-ebon-62.vercel.app/projects/systolic-mac-array.html) — Signed 8-bit MAC array that met a 500 MHz constraint in Nangate 45 nm.
 
-Digital design at NASA, NU Silicon Initiative, and Northwestern Solar Car.
-
 ## Technical Stack
 
 ### Hardware and FPGA
