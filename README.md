@@ -1,8 +1,10 @@
 # Spencer Kogoma
 
-Computer Engineering & violin performance @ Northwestern
+Computer Engineering & Violin Performance @ Northwestern
 
 [Portfolio](https://portfolio-beta-ebon-62.vercel.app) · [LinkedIn](https://www.linkedin.com/in/spencerkogoma)
+
+FPGA/ASIC Design & Low-latency enthusianst
 
 ## Repos
 
