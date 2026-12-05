@@ -12,7 +12,7 @@ I build and verify RTL. I study computer engineering and violin performance at N
 
 ## Technical Stack
 
-### Hardware and FPGA
+### Hardware
 
 ![SystemVerilog](https://img.shields.io/badge/SystemVerilog-RTL-2F4F4F?style=flat-square)
 ![Verilog](https://img.shields.io/badge/Verilog-RTL-2F4F4F?style=flat-square)
@@ -20,21 +20,13 @@ I build and verify RTL. I study computer engineering and violin performance at N
 ![Vivado](https://img.shields.io/badge/Vivado-FPGA%20Toolchain-FFB000?style=flat-square)
 ![MATLAB](https://img.shields.io/badge/MATLAB-Modeling-0076A8?style=flat-square)
 
-### Programming
+### Software
 
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 
-### Software and Tools
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![NPM](https://img.shields.io/badge/NPM-CB3837?style=flat-square&logo=npm&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chart.js&logoColor=white)
-
-### Design and Verification
+### Verification
 
 Tcl, Bash, Xcelium, Genus, Innovus, cocotb, Verilator, Icarus Verilog, Xpedition, Altium Designer, Linux, Git
 
